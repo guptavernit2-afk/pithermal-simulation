@@ -18,7 +18,7 @@ git clone https://github.com/guptavernit2-afk/pithermal-simulation.git && git cl
 
 For a classroom laptop that is already offline, copy both prepared folders onto it side by side. Keep the folder names `pithermal-simulation` and `pithermal-hardware`. Only the automated browser checks need Node.js and an npm dependency. [Test setup](#reproduce-the-checks)
 
-## Run the circuit workbench
+## Run the circuit workbbench
 
 1. To demonstrate offline operation, switch off Wi-Fi and unplug Ethernet if connected. The workbench uses the laptop's loopback address.
 2. Open a terminal in `pithermal-simulation`, or enter `cd pithermal-simulation` from the parent folder. Start the entire demo with one command. Use `python3` if that is your Python 3 command.
